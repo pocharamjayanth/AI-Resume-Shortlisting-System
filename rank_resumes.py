@@ -44,4 +44,4 @@ print(df.to_string(index=False))
 
 # 5. Save to Excel/CSV
 df.to_csv("Ranked_Candidates.csv", index=False)
-print("\n✅ Report saved as Ranked_Candidates.csv")
+print("\n[SUCCESS] Report saved as Ranked_Candidates.csv")
